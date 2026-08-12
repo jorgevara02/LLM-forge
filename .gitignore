@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Symlink al vault de Obsidian
+docs/llm-forge-doc
+
+# Configuración local de Claude Code
+.claude/
+
+# Bibliotecas de Excalidraw
+*.excalidrawlib
