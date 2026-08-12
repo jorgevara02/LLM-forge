@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://claude.ai/chat/d69c3205-6106-4017-82e1-325d30a81f65
+HostUrl=https://claude.ai/api/organizations/04a11353-07c4-4855-944d-ae1c1e755a98/conversations/d69c3205-6106-4017-82e1-325d30a81f65/wiggle/download-file?path=%2Fmnt%2Fuser-data%2Foutputs%2F.github%2Fworkflows%2Frelease.yml
