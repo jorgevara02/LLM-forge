@@ -29,7 +29,7 @@ class HuggingFaceModelStore:
         dir_size = self._directory_size(dir)
         if path.exists() and path.is_dir():
             shutil.rmtree(path)
-            print(f"Removed directory: {path}. Freed {round(dir_size, 2) / (2**30)} GiB")
+            print(f"Removed directory: {path}. Freed {dir_size / (2**30):.2f} GiB")
         else:
             print(f"Directory {path} does not exist or is not a directory")
 

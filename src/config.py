@@ -15,6 +15,7 @@ def _ensure_dir(path: Path) -> Path:
 
 ManagedDir = Annotated[Path, AfterValidator(_ensure_dir)]
 
+
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -22,8 +23,10 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    models_root_dir: ManagedDir = get_project_root() / "models"
+    models_root_dir: ManagedDir = get_project_root() / "data" / "models"
     hf_token: SecretStr | None = None
+    db_url: str = f"sqlite:///{get_project_root() / 'data' / 'llm_forge.db'}"
+
 
 @lru_cache
 def get_settings() -> Settings:

@@ -229,7 +229,9 @@ docs/llm-forge-doc
 *.excalidrawlib
 
 # Local models
-models/
+/models/
 
 # Claude Code instructions
 CLAUDE.md
+
+data/
